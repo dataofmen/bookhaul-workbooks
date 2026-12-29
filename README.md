@@ -1,2 +1,18 @@
-# bookhaul-workbooks
-BookHaul public domain classic workbooks (A4 PDF)
+# 북하울(BookHaul) 실천 워크북 아카이브
+
+한·미 동시 퍼블릭 도메인 고전 비디오 에세이에 동반되는 A4 4쪽 실천 워크북 PDF 저장소입니다.
+
+- 카탈로그 페이지: https://dataofmen.github.io/bookhaul-workbooks/
+- 저장소: https://github.com/dataofmen/bookhaul-workbooks
+
+## 배포된 워크북
+
+| 회차 | 작품 | 저자 | 바로 열기 (Pages) | 다운로드 (Release) |
+| --- | --- | --- | --- | --- |
+| `2026-12-23-meditations` | 『명상록』 | 마르쿠스 아우렐리우스 | [PDF 열기](https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-23-meditations/meditations-workbook.pdf) | [다운로드](https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-23-meditations/meditations-workbook.pdf) |
+
+## 저작권 및 출처 원칙
+
+- 한·미 동시 퍼블릭 도메인 원전만 사용합니다.
+- 현대 저작권 번역문은 사용하지 않습니다.
+- 서체는 오픈 라이선스(SIL OFL 1.1) 로컬 폰트를 사용합니다.

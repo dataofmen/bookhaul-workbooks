@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "2026-12-23-meditations",
+    "book_title": "명상록",
+    "author": "마르쿠스 아우렐리우스",
+    "title": "마르쿠스 아우렐리우스의 흔들리지 않는 마음의 12가지 원칙",
+    "filename": "meditations-workbook.pdf",
+    "bytes": 1005744,
+    "sha256": "b0277a80a1d8e5f2c9331e6cba92db1353a372a4eb8a5b8067b7b3de94f8a4d3",
+    "pages_url": "https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-23-meditations/meditations-workbook.pdf",
+    "release_url": "https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-23-meditations/meditations-workbook.pdf",
+    "root_url": "https://x.com/bookhaul_/status/2135913742995243476",
+    "pd_verification": {
+      "author_death_year": 180,
+      "first_pub_year": 180,
+      "korea_pd": true,
+      "us_pd": true,
+      "source_text": "George W. Chrystal 1902 (Project Gutenberg #55317)",
+      "artwork": "The Met Open Access CC0 #195735",
+      "fonts": "Nanum Myeongjo + EB Garamond (SIL OFL 1.1)"
+    },
+    "published_at": "2026-12-29T23:45:12+09:00"
+  }
+]
