@@ -20,5 +20,27 @@
       "fonts": "Nanum Myeongjo + EB Garamond (SIL OFL 1.1)"
     },
     "published_at": "2026-12-29T23:51:47+09:00"
+  },
+  {
+    "slug": "2026-12-24-seneca-shortness-of-life",
+    "book_title": "인생의 짧음에 대하여",
+    "author": "세네카",
+    "title": "세네카의 시간을 빼앗기지 않는 12가지 원칙",
+    "filename": "seneca-shortness-of-life-workbook.pdf",
+    "bytes": 1010393,
+    "sha256": "58a8ca7262a438bb20851dd60e26ff5d247a2308487cdbf2d1f25b1601293e66",
+    "pages_url": "https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-24-seneca-shortness-of-life/seneca-shortness-of-life-workbook.pdf",
+    "release_url": "https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-24-seneca-shortness-of-life/seneca-shortness-of-life-workbook.pdf",
+    "root_url": "https://x.com/bookhaul_/status/2135928297842421770",
+    "pd_verification": {
+      "author_death_year": 65,
+      "first_pub_year": 49,
+      "korea_pd": true,
+      "us_pd": true,
+      "source_text": "Aubrey Stewart 1889 (Project Gutenberg #64576)",
+      "artwork": "The Met Open Access CC0 #459195",
+      "fonts": "Nanum Myeongjo + EB Garamond (SIL OFL 1.1)"
+    },
+    "published_at": "2026-12-30T00:55:19+09:00"
   }
 ]
