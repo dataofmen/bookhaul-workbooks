@@ -42,5 +42,27 @@
       "fonts": "Nanum Myeongjo + EB Garamond (SIL OFL 1.1)"
     },
     "published_at": "2026-12-30T00:56:33+09:00"
+  },
+  {
+    "slug": "2026-12-27-franklin-autobiography",
+    "book_title": "벤저민 프랭클린 자서전",
+    "author": "벤저민 프랭클린",
+    "title": "벤저민 프랭클린의 평생을 복리로 키운 12가지 자기설계 원칙",
+    "filename": "franklin-workbook.pdf",
+    "bytes": 1025385,
+    "sha256": "97dbd18d992db06a5bde5d7190cbbc9fa6d0fccb414972c16716921fd3bae8fd",
+    "pages_url": "https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-27-franklin-autobiography/franklin-workbook.pdf",
+    "release_url": "https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-27-franklin-autobiography/franklin-workbook.pdf",
+    "root_url": "https://x.com/bookhaul_/status/2137000631819018581",
+    "pd_verification": {
+      "author_death_year": 1790,
+      "first_pub_year": 1791,
+      "korea_pd": true,
+      "us_pd": true,
+      "source_text": "Harvard Classics 1909 (Project Gutenberg #148)",
+      "artwork": "The Met Open Access CC0 #208578 (Houdon, 1778)",
+      "fonts": "Nanum Myeongjo + EB Garamond (SIL OFL 1.1)"
+    },
+    "published_at": "2026-12-30T01:07:07+09:00"
   }
 ]
