@@ -4,6 +4,7 @@
 
 - 카탈로그 페이지: https://dataofmen.github.io/bookhaul-workbooks/
 - Spotify 팟캐스트: https://open.spotify.com/show/0LYz4ON7lxyaTpND0DlaeM
+- Apple 팟캐스트: https://podcasts.apple.com/kr/podcast/id6854488633
 - YouTube 채널: https://www.youtube.com/@bookhaul_kr
 - 저장소: https://github.com/dataofmen/bookhaul-workbooks
 
