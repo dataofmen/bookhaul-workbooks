@@ -82,5 +82,27 @@
       "fonts": "Nanum Myeongjo + EB Garamond (SIL OFL 1.1)"
     },
     "published_at": "2026-12-31T17:29:56+09:00"
+  },
+  {
+    "slug": "2026-12-31-seneca-letters",
+    "book_title": "도덕 서한",
+    "author": "세네카",
+    "title": "네로 옆의 최고 부자가 가난을 연습한 이유 · 세네카 『도덕 서한』",
+    "filename": "seneca-letters-workbook.pdf",
+    "bytes": 584012,
+    "sha256": "177324bd6fef981a3bd25a3d61fc58be77bd261e927ca179b6a3ca5455ebcea1",
+    "pages_url": "https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-31-seneca-letters/seneca-letters-workbook.pdf",
+    "release_url": "https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-31-seneca-letters/seneca-letters-workbook.pdf",
+    "root_url": "",
+    "pd_verification": {
+      "author_death_year": 65,
+      "first_pub_year": 65,
+      "korea_pd": true,
+      "us_pd": true,
+      "source_text": "Seneca Original Latin (Epistulae morales ad Lucilium, AD 62-65, Latin Wikisource / The Latin Library)",
+      "artwork": "The Met Open Access CC0 #387848 (Lucas Vorsterman I, ca. 1620)",
+      "fonts": "Nanum Myeongjo + EB Garamond (SIL OFL 1.1)"
+    },
+    "published_at": "2026-12-31T21:52:40+09:00"
   }
 ]
