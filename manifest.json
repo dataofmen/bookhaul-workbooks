@@ -64,5 +64,23 @@
       "fonts": "Nanum Myeongjo + EB Garamond (SIL OFL 1.1)"
     },
     "published_at": "2026-12-30T01:08:03+09:00"
+  },
+  {
+    "slug": "2026-12-31-closed-book-reading",
+    "book_title": "책을 덮고 써 보는 독서법",
+    "author": "북하울",
+    "title": "분명 읽었는데 왜 남는 게 없을까? 책을 덮고 써 보는 독서법",
+    "filename": "closed-book-reading-workbook.pdf",
+    "bytes": 153789,
+    "sha256": "a7dbc7e779516a02f706e47d90fb035585215076f54bcd3be49a1460bbf092a5",
+    "pages_url": "https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-31-closed-book-reading/closed-book-reading-workbook.pdf",
+    "release_url": "https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-31-closed-book-reading/closed-book-reading-workbook.pdf",
+    "root_url": "",
+    "pd_verification": {
+      "source_text": "운영자가 직접 해 보고 쓴 글",
+      "artwork": "자체 제작 SVG",
+      "fonts": "Nanum Myeongjo + EB Garamond (SIL OFL 1.1)"
+    },
+    "published_at": "2026-12-31T17:29:56+09:00"
   }
 ]

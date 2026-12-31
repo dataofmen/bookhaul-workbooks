@@ -15,6 +15,7 @@
 | `2026-12-23-meditations` | 『명상록』 | 마르쿠스 아우렐리우스 | [PDF 열기](https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-23-meditations/meditations-workbook.pdf) | [다운로드](https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-23-meditations/meditations-workbook.pdf) |
 | `2026-12-24-seneca-shortness-of-life` | 『인생의 짧음에 대하여』 | 세네카 | [PDF 열기](https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-24-seneca-shortness-of-life/seneca-shortness-of-life-workbook.pdf) | [다운로드](https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-24-seneca-shortness-of-life/seneca-shortness-of-life-workbook.pdf) |
 | `2026-12-27-franklin-autobiography` | 『벤저민 프랭클린 자서전』 | 벤저민 프랭클린 | [PDF 열기](https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-27-franklin-autobiography/franklin-workbook.pdf) | [다운로드](https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-27-franklin-autobiography/franklin-workbook.pdf) |
+| `2026-12-31-closed-book-reading` | 『책을 덮고 써 보는 독서법』 | 북하울 | [PDF 열기](https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-31-closed-book-reading/closed-book-reading-workbook.pdf) | [다운로드](https://github.com/dataofmen/bookhaul-workbooks/releases/download/2026-12-31-closed-book-reading/closed-book-reading-workbook.pdf) |
 
 ## 저작권 및 출처 원칙
 
