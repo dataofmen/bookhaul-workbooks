@@ -3,6 +3,8 @@
 한·미 동시 퍼블릭 도메인 고전 비디오 에세이에 동반되는 A4 4쪽 실천 워크북 PDF 저장소입니다.
 
 - 카탈로그 페이지: https://dataofmen.github.io/bookhaul-workbooks/
+- Spotify 팟캐스트: https://open.spotify.com/show/0LYz4ON7lxyaTpND0DlaeM
+- YouTube 채널: https://www.youtube.com/@bookhaul_kr
 - 저장소: https://github.com/dataofmen/bookhaul-workbooks
 
 ## 배포된 워크북
