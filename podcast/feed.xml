@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>북하울 · 10분 고전 에세이</title>
+    <link>https://www.youtube.com/@bookhaul_kr</link>
+    <language>ko</language>
+    <copyright>© 2026 BookHaul · 원전은 한·미 퍼블릭 도메인 고전 기반</copyright>
+    <description>읽지 않아도, 일단 데려옵니다. 북하울은 저작권이 만료된 한·미 퍼블릭 도메인 고전을 7~10분 2인 오디오 에세이로 정리하고, 오늘 바로 써먹을 무료 A4 실천 워크북 PDF와 함께 전합니다. 매 회차 설명란에서 챕터, 무료 워크북 다운로드 링크, 유튜브 동판화 영상 에세이를 확인할 수 있습니다.
+
+[AI 음성 안내]
+이 팟캐스트의 2인 음성 대담은 저작권이 만료된 퍼블릭 도메인 고전 원문과 북하울 편집 원고를 바탕으로 Google NotebookLM AI 음성 기술로 제작했습니다.</description>
+    <lastBuildDate>Thu, 31 Dec 2026 04:02:44 GMT</lastBuildDate>
+    <atom:link href="https://dataofmen.github.io/bookhaul-workbooks/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:subtitle>오래된 고전을 오늘의 실천으로 바꾸는 10분 오디오 에세이</itunes:subtitle>
+    <itunes:author>북하울 (BookHaul)</itunes:author>
+    <itunes:summary>오래된 고전을 오늘의 실천으로 바꾸는 10분 오디오 에세이</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>북하울 (BookHaul)</itunes:name>
+      <itunes:email>dataofmen@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://dataofmen.github.io/bookhaul-workbooks/podcast/cover-3000x3000.jpg"/>
+    <image>
+      <url>https://dataofmen.github.io/bookhaul-workbooks/podcast/cover-3000x3000.jpg</url>
+      <title>북하울 · 10분 고전 에세이</title>
+      <link>https://www.youtube.com/@bookhaul_kr</link>
+    </image>
+    <itunes:category text="Education">
+      <itunes:category text="Self-Improvement"/>
+    </itunes:category>
+    <itunes:category text="Arts">
+      <itunes:category text="Books"/>
+    </itunes:category>
+    <item>
+      <title>EP.03 · 『벤저민 프랭클린 자서전』 | 실수를 오탈자로 고쳐 쓴 7분 34초 오디오 에세이</title>
+      <description>『벤저민 프랭클린 자서전』의 핵심 원칙과 시대적 한계를 한·미 퍼블릭 도메인 원전을 바탕으로 7분 34초 밀도형 2인 대담 오디오 에세이로 정리했습니다.
+
+[챕터]
+00:00 01 · 오탈자(errata) 사고법
+01:18 02 · 단정 금지 화법 · 13덕목
+02:45 03 · 신용 · 작은 부탁 · 준토
+04:40 04 · 특허 거절 · 비판적 시선
+05:54 05 · 하루 13분 루틴 · 해독제
+06:53 06 · 실천 워크북 · 마무리
+
+[무료 A4 실천 워크북 PDF]
+https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-27-franklin-autobiography/franklin-workbook.pdf
+
+[유튜브 영상 에세이]
+https://youtu.be/1rIr2Gzhm0Q
+
+[원전 및 출처]
+- 원전: Harvard Classics 1909 (Project Gutenberg #148)
+- 도판/초상화: The Met Open Access CC0 #208578 (Jean-Antoine Houdon, 1778)
+- 현대 저작권 번역문은 사용하지 않았습니다.
+
+[AI 음성 안내]
+이 팟캐스트의 2인 음성 대담은 저작권이 만료된 퍼블릭 도메인 고전 원문과 북하울 편집 원고를 바탕으로 Google NotebookLM AI 음성 기술로 제작했습니다.</description>
+      <link>https://youtu.be/1rIr2Gzhm0Q</link>
+      <guid isPermaLink="false">bookhaul:ep:2026-12-27-franklin-autobiography</guid>
+      <pubDate>Sun, 27 Dec 2026 01:40:38 GMT</pubDate>
+      <enclosure url="https://dataofmen.github.io/bookhaul-workbooks/podcast/episodes/ep03-franklin-autobiography.mp3" length="7348611" type="audio/mpeg"/>
+      <itunes:title>EP.03 · 『벤저민 프랭클린 자서전』 | 실수를 오탈자로 고쳐 쓴 7분 34초 오디오 에세이</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>07:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>『벤저민 프랭클린 자서전』의 핵심 원칙과 시대적 한계를 한·미 퍼블릭 도메인 원전을 바탕으로 7분 34초 밀도형 2인 대담 오디오 에세이로 정리했습니다.</itunes:summary>
+    </item>
+    <item>
+      <title>EP.02 · 세네카 『인생의 짧음에 대하여』 | 내 시간에 현금 가격표를 붙이는 6분 57초 에세이</title>
+      <description>세네카 『인생의 짧음에 대하여』의 핵심 원칙과 시대적 한계를 한·미 퍼블릭 도메인 원전을 바탕으로 6분 57초 밀도형 2인 대담 오디오 에세이로 정리했습니다.
+
+[챕터]
+00:00 01. 낭비 진단 · 시간 경계선과 보이지 않는 가격표
+01:28 02. 바쁨의 착각 · 표류 vs 항해
+02:25 03. 50세 유예 경고 · 과거·현재·미래 세 가지 시간 · 투란니우스
+04:00 04. 비판적 시선 · 매일 1시간 시간 주권 블록
+04:57 05. 하루 13분 시간 감사 루틴 · 5가지 시간 도둑 해독제
+06:16 06. 실천 워크북(A4 4쪽) · 오늘 거절할 약속 질문
+
+[무료 A4 실천 워크북 PDF]
+https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-24-seneca-shortness-of-life/seneca-shortness-of-life-workbook.pdf
+
+[유튜브 영상 에세이]
+https://youtu.be/XCB7ojPfRgs
+
+[원전 및 출처]
+- 원전: Aubrey Stewart 1889 (Project Gutenberg #64576)
+- 도판/초상화: The Met Open Access CC0 #459195 (Peter Paul Rubens, Pseudo-Seneca, 1600~1626)
+- 현대 저작권 번역문은 사용하지 않았습니다.
+
+[AI 음성 안내]
+이 팟캐스트의 2인 음성 대담은 저작권이 만료된 퍼블릭 도메인 고전 원문과 북하울 편집 원고를 바탕으로 Google NotebookLM AI 음성 기술로 제작했습니다.</description>
+      <link>https://youtu.be/XCB7ojPfRgs</link>
+      <guid isPermaLink="false">bookhaul:ep:2026-12-24-seneca-shortness-of-life</guid>
+      <pubDate>Thu, 24 Dec 2026 02:39:30 GMT</pubDate>
+      <enclosure url="https://dataofmen.github.io/bookhaul-workbooks/podcast/episodes/ep02-seneca-shortness-of-life.mp3" length="6754279" type="audio/mpeg"/>
+      <itunes:title>EP.02 · 세네카 『인생의 짧음에 대하여』 | 내 시간에 현금 가격표를 붙이는 6분 57초 에세이</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>06:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>세네카 『인생의 짧음에 대하여』의 핵심 원칙과 시대적 한계를 한·미 퍼블릭 도메인 원전을 바탕으로 6분 57초 밀도형 2인 대담 오디오 에세이로 정리했습니다.</itunes:summary>
+    </item>
+    <item>
+      <title>EP.01 · 마르쿠스 아우렐리우스 『명상록』 | 사건과 해석을 분리하는 7분 7초 에세이</title>
+      <description>마르쿠스 아우렐리우스 『명상록』의 12가지 원칙과 시대적 한계를 한·미 퍼블릭 도메인 원전을 바탕으로 7분 7초 밀도형 2인 대담 오디오 에세이로 정리했습니다.
+
+[챕터]
+00:00 01. 마음의 엑스레이 · 이불 밖의 의무 · 아침 예방접종
+01:41 02. 사건과 해석 분리 · 쓴 오이 · 조개 피 양털
+02:44 03. 내면의 성채 · 타인 시선 역설 · 현재뿐(2.14 정정)
+04:00 04. 벌집과 실행 · 장애물 불꽃 · 비판적 시선
+05:41 05. 하루 13분 스토아 루틴 · 5가지 함정 해독제
+06:26 06. 실천 워크북(A4 4쪽) · 오늘 밤 사건·해석 질문
+
+[무료 A4 실천 워크북 PDF]
+https://dataofmen.github.io/bookhaul-workbooks/workbooks/2026-12-23-meditations/meditations-workbook.pdf
+
+[유튜브 영상 에세이]
+https://youtu.be/Yeg7itQ3WmE
+
+[원전 및 출처]
+- 원전: George W. Chrystal 1902 (Project Gutenberg #55317)
+- 도판/초상화: The Met Open Access CC0 #195735 (Bronze Bust of Marcus Aurelius, 16th c.)
+- 현대 저작권 번역문은 사용하지 않았습니다.
+
+[AI 음성 안내]
+이 팟캐스트의 2인 음성 대담은 저작권이 만료된 퍼블릭 도메인 고전 원문과 북하울 편집 원고를 바탕으로 Google NotebookLM AI 음성 기술로 제작했습니다.</description>
+      <link>https://youtu.be/Yeg7itQ3WmE</link>
+      <guid isPermaLink="false">bookhaul:ep:2026-12-23-meditations</guid>
+      <pubDate>Thu, 24 Dec 2026 01:41:39 GMT</pubDate>
+      <enclosure url="https://dataofmen.github.io/bookhaul-workbooks/podcast/episodes/ep01-meditations.mp3" length="6914763" type="audio/mpeg"/>
+      <itunes:title>EP.01 · 마르쿠스 아우렐리우스 『명상록』 | 사건과 해석을 분리하는 7분 7초 에세이</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>07:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>마르쿠스 아우렐리우스 『명상록』의 12가지 원칙과 시대적 한계를 한·미 퍼블릭 도메인 원전을 바탕으로 7분 7초 밀도형 2인 대담 오디오 에세이로 정리했습니다.</itunes:summary>
+    </item>
+  </channel>
+</rss>
